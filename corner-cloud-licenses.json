@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795947341504,
+  "updatedAt": 1795947770175,
   "deletedIds": [],
   "licenses": [
     {
@@ -257,14 +257,14 @@
       "status": "active",
       "maxAccounts": 9999,
       "maxInstances": 9999,
-      "boundUserId": null,
-      "boundUsername": null,
-      "boundHwid": null,
+      "boundUserId": "8b4a8a3abec3",
+      "boundUsername": "7H_yarrr",
+      "boundHwid": "6A06F4375759711F3C2D8EF6",
       "isMasterKey": false,
       "note": "",
       "createdAt": 1795872357471,
-      "updatedAt": 1795872357471,
-      "activatedAt": null
+      "updatedAt": 1795947770173,
+      "activatedAt": 1795947770173
     }
   ],
   "users": [
@@ -398,6 +398,21 @@
       "createdAt": 1795678226956,
       "updatedAt": 1795678226956,
       "lastLoginAt": 1795678226956
+    },
+    {
+      "id": "8b4a8a3abec3",
+      "username": "7H_yarrr",
+      "displayName": "인지기",
+      "passwordHash": "ae3ea3178d3eb060fa8b21c2:3b5737f47b8eecd98b7d319e8b63bed8e3131ce8c5f71f888da5e28df7e12f4e",
+      "role": "user",
+      "isMasterAdmin": false,
+      "licenseId": "2d210b064d1b",
+      "licenseKey": "TC-EAAA-3NLY-MJ4H",
+      "hwid": "6A06F4375759711F3C2D8EF6",
+      "suspended": false,
+      "createdAt": 1795947770173,
+      "updatedAt": 1795947770173,
+      "lastLoginAt": 1795947770173
     }
   ]
 }
