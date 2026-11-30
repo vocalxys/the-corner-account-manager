@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1795947770175,
+  "updatedAt": 1796036638937,
   "deletedIds": [],
   "licenses": [
     {
@@ -259,11 +259,11 @@
       "maxInstances": 9999,
       "boundUserId": "8b4a8a3abec3",
       "boundUsername": "7H_yarrr",
-      "boundHwid": "6A06F4375759711F3C2D8EF6",
+      "boundHwid": null,
       "isMasterKey": false,
       "note": "",
       "createdAt": 1795872357471,
-      "updatedAt": 1795947770173,
+      "updatedAt": 1796036638933,
       "activatedAt": 1795947770173
     }
   ],
@@ -408,10 +408,10 @@
       "isMasterAdmin": false,
       "licenseId": "2d210b064d1b",
       "licenseKey": "TC-EAAA-3NLY-MJ4H",
-      "hwid": "6A06F4375759711F3C2D8EF6",
+      "hwid": null,
       "suspended": false,
       "createdAt": 1795947770173,
-      "updatedAt": 1795947770173,
+      "updatedAt": 1796036638933,
       "lastLoginAt": 1795947770173
     }
   ]
