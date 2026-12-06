@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796315118279,
+  "updatedAt": 1796556399728,
   "deletedIds": [],
   "licenses": [
     {
@@ -283,6 +283,25 @@
       "note": "",
       "createdAt": 1796315118263,
       "updatedAt": 1796315118263,
+      "activatedAt": null
+    },
+    {
+      "id": "791098a3e31e",
+      "key": "TC-NAAA-XN9D-RKW8",
+      "role": "vip",
+      "durationDays": 0,
+      "isLifetime": true,
+      "expiresAt": null,
+      "status": "active",
+      "maxAccounts": 9999,
+      "maxInstances": 9999,
+      "boundUserId": null,
+      "boundUsername": null,
+      "boundHwid": null,
+      "isMasterKey": false,
+      "note": "",
+      "createdAt": 1796556399717,
+      "updatedAt": 1796556399717,
       "activatedAt": null
     }
   ],
