@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796672628587,
+  "updatedAt": 1796672646283,
   "deletedIds": [],
   "licenses": [
     {
@@ -333,14 +333,14 @@
       "status": "active",
       "maxAccounts": 9999,
       "maxInstances": 9999,
-      "boundUserId": null,
-      "boundUsername": null,
-      "boundHwid": null,
+      "boundUserId": "bc37a1728687",
+      "boundUsername": "User_UN9C",
+      "boundHwid": "C5FB11C4EEDCDCE1AEA8D778",
       "isMasterKey": false,
       "note": "",
       "createdAt": 1796598299970,
-      "updatedAt": 1796598299970,
-      "activatedAt": null
+      "updatedAt": 1796672646281,
+      "activatedAt": 1796672646281
     }
   ],
   "users": [
@@ -489,6 +489,21 @@
       "createdAt": 1795947770173,
       "updatedAt": 1796036706083,
       "lastLoginAt": 1796036706083
+    },
+    {
+      "id": "bc37a1728687",
+      "username": "User_UN9C",
+      "displayName": "User_UN9C",
+      "passwordHash": "92d3d959cb585cc6f2001046:6d4983dae16ee7e11a16f5c3120e5143d3ee9d475b0f1be33064fe5f21cf1d17",
+      "role": "vip",
+      "isMasterAdmin": false,
+      "licenseId": "0916202164bf",
+      "licenseKey": "TC-NAAA-CNGT-UN9C",
+      "hwid": "C5FB11C4EEDCDCE1AEA8D778",
+      "suspended": false,
+      "createdAt": 1796672646281,
+      "updatedAt": 1796672646281,
+      "lastLoginAt": 1796672646281
     }
   ]
 }
