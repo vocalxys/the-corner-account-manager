@@ -1,5 +1,5 @@
 {
-  "updatedAt": 1796712173563,
+  "updatedAt": 1796712860844,
   "deletedIds": [],
   "licenses": [
     {
@@ -352,14 +352,14 @@
       "status": "active",
       "maxAccounts": 9999,
       "maxInstances": 9999,
-      "boundUserId": null,
-      "boundUsername": null,
-      "boundHwid": null,
+      "boundUserId": "30b293b044d3",
+      "boundUsername": "ipolikz",
+      "boundHwid": "D281FE4B96474A949E3512E4",
       "isMasterKey": false,
       "note": "",
       "createdAt": 1796710983518,
-      "updatedAt": 1796710983518,
-      "activatedAt": null
+      "updatedAt": 1796712860842,
+      "activatedAt": 1796712860842
     }
   ],
   "users": [
@@ -523,6 +523,21 @@
       "createdAt": 1796672646281,
       "updatedAt": 1796672646281,
       "lastLoginAt": 1796672646281
+    },
+    {
+      "id": "30b293b044d3",
+      "username": "ipolikz",
+      "displayName": "mawonyoung",
+      "passwordHash": "cab95b2d1acd561dc5de0fac:5ca47e2c072c61a3e02852c376e6c7a78f365a5b96c3380b523096384beb8114",
+      "role": "vip",
+      "isMasterAdmin": false,
+      "licenseId": "ff479ddb7315",
+      "licenseKey": "TC-NAAA-WN93-NAFZ",
+      "hwid": "D281FE4B96474A949E3512E4",
+      "suspended": false,
+      "createdAt": 1796712860842,
+      "updatedAt": 1796712860842,
+      "lastLoginAt": 1796712860842
     }
   ]
 }
